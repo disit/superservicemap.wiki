@@ -1,6 +1,8 @@
 ## Install superservicemap
 install needed packages:
 
+    sudo apt-get install tomcat8
+    sudo apt-get install mysql
     sudo apt-get install maven
 
 get superservicemap from github and build it
